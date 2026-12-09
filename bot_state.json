@@ -1,4 +1,44 @@
 {
-  "setups": {},
+  "setups": {
+    "EDENUSDT|LONG|2026-12-09T10:45:00+00:00": {
+      "symbol": "EDENUSDT",
+      "direction": "LONG",
+      "candles": 3,
+      "move_pct": 17.380952380952383,
+      "entry": 0.11410898,
+      "stop": 0.10984346,
+      "tp3": 0.12690553999999998,
+      "tp4": 0.13117105999999998,
+      "end_time": "2026-12-09T10:45:00+00:00",
+      "status": "WAITING",
+      "last_checked_candle": "2026-12-09T10:45:00+00:00"
+    },
+    "RLUSDUSDT|LONG|2026-12-09T10:45:00+00:00": {
+      "symbol": "RLUSDUSDT",
+      "direction": "LONG",
+      "candles": 3,
+      "move_pct": 0.019990004997499047,
+      "entry": 1.0006146,
+      "stop": 1.0005642,
+      "tp3": 1.0007658000000004,
+      "tp4": 1.0008162000000005,
+      "end_time": "2026-12-09T10:45:00+00:00",
+      "status": "WAITING",
+      "last_checked_candle": "2026-12-09T10:45:00+00:00"
+    },
+    "TRXUSDT|LONG|2026-12-09T10:45:00+00:00": {
+      "symbol": "TRXUSDT",
+      "direction": "LONG",
+      "candles": 5,
+      "move_pct": 0.33370411568409786,
+      "entry": 0.2700438,
+      "stop": 0.2698926,
+      "tp3": 0.27049740000000005,
+      "tp4": 0.2706486000000001,
+      "end_time": "2026-12-09T10:45:00+00:00",
+      "status": "WAITING",
+      "last_checked_candle": "2026-12-09T10:45:00+00:00"
+    }
+  },
   "sent_alerts": []
 }
