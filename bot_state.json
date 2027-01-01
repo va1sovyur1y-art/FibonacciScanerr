@@ -1,43 +1,69 @@
 {
   "setups": {
-    "EDENUSDT|LONG|2026-12-09T10:45:00+00:00": {
-      "symbol": "EDENUSDT",
+    "ZECUSDT|LONG|2027-01-01T03:00:00+00:00": {
+      "symbol": "ZECUSDT",
       "direction": "LONG",
       "candles": 3,
-      "move_pct": 17.380952380952383,
-      "entry": 0.11410898,
-      "stop": 0.10984346,
-      "tp3": 0.12690553999999998,
-      "tp4": 0.13117105999999998,
-      "end_time": "2026-12-09T10:45:00+00:00",
+      "move_pct": 2.1201054980726406,
+      "entry": 995.6196,
+      "stop": 990.9492,
+      "tp3": 1009.6307999999999,
+      "tp4": 1014.3011999999999,
+      "end_time": "2027-01-01T03:00:00+00:00",
       "status": "WAITING",
-      "last_checked_candle": "2026-12-09T10:45:00+00:00"
+      "last_checked_candle": "2027-01-01T03:00:00+00:00"
     },
-    "RLUSDUSDT|LONG|2026-12-09T10:45:00+00:00": {
-      "symbol": "RLUSDUSDT",
-      "direction": "LONG",
-      "candles": 3,
-      "move_pct": 0.019990004997499047,
-      "entry": 1.0006146,
-      "stop": 1.0005642,
-      "tp3": 1.0007658000000004,
-      "tp4": 1.0008162000000005,
-      "end_time": "2026-12-09T10:45:00+00:00",
-      "status": "WAITING",
-      "last_checked_candle": "2026-12-09T10:45:00+00:00"
-    },
-    "TRXUSDT|LONG|2026-12-09T10:45:00+00:00": {
-      "symbol": "TRXUSDT",
+    "SOLUSDT|LONG|2027-01-01T03:00:00+00:00": {
+      "symbol": "SOLUSDT",
       "direction": "LONG",
       "candles": 5,
-      "move_pct": 0.33370411568409786,
-      "entry": 0.2700438,
-      "stop": 0.2698926,
-      "tp3": 0.27049740000000005,
-      "tp4": 0.2706486000000001,
-      "end_time": "2026-12-09T10:45:00+00:00",
+      "move_pct": 0.8559919436052452,
+      "entry": 59.78886,
+      "stop": 59.666219999999996,
+      "tp3": 60.15678000000001,
+      "tp4": 60.279420000000016,
+      "end_time": "2027-01-01T03:00:00+00:00",
       "status": "WAITING",
-      "last_checked_candle": "2026-12-09T10:45:00+00:00"
+      "last_checked_candle": "2027-01-01T03:00:00+00:00"
+    },
+    "HYPEUSDT|LONG|2027-01-01T03:00:00+00:00": {
+      "symbol": "HYPEUSDT",
+      "direction": "LONG",
+      "candles": 5,
+      "move_pct": 1.1192423590185123,
+      "entry": 70.02402,
+      "stop": 69.83753999999999,
+      "tp3": 70.58346,
+      "tp4": 70.76994,
+      "end_time": "2027-01-01T03:00:00+00:00",
+      "status": "WAITING",
+      "last_checked_candle": "2027-01-01T03:00:00+00:00"
+    },
+    "BNBUSDT|LONG|2027-01-01T03:00:00+00:00": {
+      "symbol": "BNBUSDT",
+      "direction": "LONG",
+      "candles": 5,
+      "move_pct": 0.5622837370242264,
+      "entry": 463.61339999999996,
+      "stop": 462.9918,
+      "tp3": 465.4781999999998,
+      "tp4": 466.09979999999973,
+      "end_time": "2027-01-01T03:00:00+00:00",
+      "status": "WAITING",
+      "last_checked_candle": "2027-01-01T03:00:00+00:00"
+    },
+    "STRKUSDT|LONG|2027-01-01T03:00:00+00:00": {
+      "symbol": "STRKUSDT",
+      "direction": "LONG",
+      "candles": 3,
+      "move_pct": 3.3482731347218566,
+      "entry": 0.07713384,
+      "stop": 0.07644168,
+      "tp3": 0.07921031999999999,
+      "tp4": 0.07990247999999998,
+      "end_time": "2027-01-01T03:00:00+00:00",
+      "status": "WAITING",
+      "last_checked_candle": "2027-01-01T03:00:00+00:00"
     }
   },
   "sent_alerts": []
